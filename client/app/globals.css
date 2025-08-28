@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* Default light mode styles: 
+      White background, dark text for everything.
+    */
+    @apply bg-white text-gray-800;
+  }
+
+  /* Dark mode styles:
+    When the 'dark' class is present, apply these styles instead.
+    Dark background, light text.
+  */
+  .dark body {
+    @apply bg-gray-900 text-gray-200;
+  }
+
+  /* Optional: You can also set default heading colors for dark mode.
+  */
+  .dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
+    @apply text-white;
+  }
+}
